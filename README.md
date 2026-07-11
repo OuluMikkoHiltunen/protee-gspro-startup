@@ -1,12 +1,12 @@
-# ProTee Labs + GSPro Simulator Startup
+# ~~ProTee Labs + GSPro Simulator~~  TV Startup
 
-Automated startup script for a golf simulator rig running [ProTee Labs](https://www.proteegolf.com/) with [GSPro](https://gsprogolf.com/). Optionally controls a Samsung TV via SmartThings for a fully automated experience.
+Automated startup script for ~~a golf simulator rig running [ProTee Labs](https://www.proteegolf.com/) with [GSPro](https://gsprogolf.com/). Optionally controls~~ a Samsung TV via SmartThings for a fully automated experience.
 
 ## Features
 
 - **Network Awareness** - Waits for internet connectivity before proceeding
 - **Samsung TV Control** - Powers on your TV automatically via SmartThings (optional)
-- **Application Launcher** - Starts ProTee Labs (which launches GSPro)
+- ~~**Application Launcher** - Starts ProTee Labs (which launches GSPro)~~
 - **Window Management** - Minimizes the GSPconnect window for a clean setup
 - **Task Scheduler Ready** - Designed to run unattended at system startup
 
@@ -15,8 +15,8 @@ Automated startup script for a golf simulator rig running [ProTee Labs](https://
 - Windows 10/11
 - PowerShell 5.1 or later
 - [ProTee Labs](https://proteevx.com/setup/) installed
-- (Optional) [SmartThings CLI](https://github.com/SmartThingsCommunity/smartthings-cli) for TV control. Use the 2.x.x version
-- (Optional) Samsung TV registered with SmartThings
+- ~~(Optional)~~ [SmartThings CLI](https://github.com/SmartThingsCommunity/smartthings-cli) for TV control. Use the 2.x.x version
+- ~~(Optional)~~ Samsung TV registered with SmartThings
 
 ## Quick Start
 
@@ -66,9 +66,9 @@ Automated startup script for a golf simulator rig running [ProTee Labs](https://
 | `window.processTimeoutSeconds` | Timeout waiting for GSPconnect | `60` |
 | `window.pollIntervalSeconds` | Poll interval for process detection | `1` |
 
-### Disabling SmartThings
+~~### Disabling SmartThings~~
 
-If you don't have a Samsung TV or SmartThings setup, simply set:
+~~If you don't have a Samsung TV or SmartThings setup, simply set:~~
 
 ```json
 {
@@ -79,7 +79,7 @@ If you don't have a Samsung TV or SmartThings setup, simply set:
 }
 ```
 
-The script will skip all TV-related operations.
+~~The script will skip all TV-related operations.~~
 
 ## Task Scheduler Setup
 
